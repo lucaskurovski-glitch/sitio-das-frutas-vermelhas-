@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sítio das Frutas Vermelhas - Produtos Frescos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <img src="https://unsplash.com" alt="Logo Sítio das Frutas Vermelhas" class="logo">
+            <h1>Sítio das Frutas Vermelhas</h1>
+            <p>Cultivo responsável e produtos direto do produtor</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Galeria Real do Sítio -->
+        <section class="gallery-section">
+            <h2>Nossa Plantação e Colheita</h2>
+            <div class="image-grid">
+                <div class="img-card">
+                    <img src="https://instagram.com" alt="Colheita de Amora no Sítio">
+                    <p>Amoras Fresquinhas no Pé</p>
+                </div>
+                <div class="img-card">
+                    <img src="https://instagram.com" alt="Plantação de Morango">
+                    <p>Morangos Selecionados</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabela de Preços -->
+        <section class="menu-section">
+            <h2>Nossos Produtos e Valores</h2>
+            <table class="price-table">
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Tipo / Estado</th>
+                        <th>Preço (kg ou unidade)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Amora</td>
+                        <td>Fresca</td>
+                        <td>R$ 20,00</td>
+                    </tr>
+                    <tr>
+                        <td>Amora</td>
+                        <td>Congelada</td>
+                        <td>R$ 20,00</td>
+                    </tr>
+                    <tr>
+                        <td>Morango</td>
+                        <td>Fresco</td>
+                        <td>R$ 25,00</td>
+                    </tr>
+                    <tr>
+                        <td>Morango</td>
+                        <td>Congelado</td>
+                        <td>R$ 20,00</td>
+                    </tr>
+                    <tr>
+                        <td>Geleia de Amora</td>
+                        <td>Pote Artesanal</td>
+                        <td>R$ 20,00</td>
+                    </tr>
+                    <tr>
+                        <td>Geleia de Morango</td>
+                        <td>Pote Artesanal</td>
+                        <td>R$ 20,00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Calculadora Interativa -->
+        <section class="order-section">
+            <h2>Simulador de Encomenda</h2>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label for="productSelect">Escolha o produto:</label>
+                    <select id="productSelect">
+                        <option value="20">Amora Fresca - R$ 20,00</option>
+                        <option value="20">Amora Congelada - R$ 20,00</option>
+                        <option value="25">Morango Fresco - R$ 25,00</option>
+                        <option value="20">Morango Congelado - R$ 20,00</option>
+                        <option value="20">Geleia de Amora - R$ 20,00</option>
+                        <option value="20">Geleia de Morango - R$ 20,00</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="quantityInput">Quantidade:</label>
+                    <input type="number" id="quantityInput" min="1" value="1">
+                </div>
+                <button type="button" id="btnCalculate">Calcular Total</button>
+            </form>
+            <div id="resultPrice" class="result-box"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sítio das Frutas Vermelhas. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
